@@ -1,6 +1,6 @@
 /**
  * Páginas que se raspan de cada tienda y los selectores CSS para leerlas.
- * Las lee el workflow de n8n (cada día a las 7:00) y también `npm run scrape` del backend.
+ * Las lee el workflow de n8n (el día 1 de cada mes) y también `npm run scrape` del backend.
  */
 
 import { useState } from "react";
@@ -228,7 +228,7 @@ export default function ScrapingPanel() {
                 title="Scraping"
                 description={
                     <>
-                        Páginas que se leen de cada tienda. n8n las lee todos los días a las 7:00; para lanzar una lectura en otro momento, abre el workflow en n8n y ejecútalo.
+                        Páginas que se leen de cada tienda. n8n las lee el día 1 de cada mes; para lanzar una lectura en otro momento, abre el workflow en n8n y ejecútalo.
                     </>
                 }
                 actions={<NewJobDialog companies={companies ?? []} onSaved={reload} />}
